@@ -1,0 +1,63 @@
+{
+  "name": "global-builtin-modules",
+  "version": "0.0.0",
+  "description": "Installs a global with lazy-loaded Node.js builtin modules",
+  "author": "Aaron Casanova <aaronccasanova@gmail.com>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./index.cjs"
+    },
+    "./install": {
+      "types": "./index.d.ts",
+      "import": "./install.js",
+      "require": "./install.cjs"
+    },
+    "./uninstall": {
+      "types": "./index.d.ts",
+      "import": "./uninstall.js",
+      "require": "./uninstall.cjs"
+    }
+  },
+  "files": [
+    "generated",
+    "index.js",
+    "index.cjs",
+    "install.js",
+    "install.cjs",
+    "uninstall.js",
+    "uninstall.cjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate-builtins.js",
+    "prepublishOnly": "npm run generate"
+  },
+  "sideEffects": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "node",
+    "builtins",
+    "builtin",
+    "lazy",
+    "global",
+    "loader"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.0.9"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaronccasanova/global-builtin-modules.git"
+  },
+  "homepage": "https://github.com/aaronccasanova/global-builtin-modules#readme",
+  "bugs": {
+    "url": "https://github.com/aaronccasanova/global-builtin-modules/issues"
+  }
+}
